@@ -1,0 +1,5 @@
+export {default as AuthPage} from './AuthPage'
+export {default as Dashboard} from './Dashbord'
+export {default as DataPurchaseForm} from './BuyDataPage'
+export {default as TransactionHistory} from './TransactionHistoryPage'
+export {default as AdminDashboard} from './AdminDashboard'
